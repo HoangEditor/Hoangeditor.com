@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "elevate-your-real-estate-videos-with-animated-lower-thirds-a",
+    title: "Elevate Your Real Estate Videos with Animated Lower Thirds and Property Spec Highlights",
+    description: "Learn how to add animated lower thirds and property spec highlights to enhance your real estate video editing and boost viewer engagement",
+    date: "2026-11-29",
+    readTime: "4 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "mastering-window-pull-techniques-in-real-estate-video-editin",
     title: "Mastering Window Pull Techniques in Real Estate Video Editing",
     description: "Learn how to balance bright windows with dark interiors in real estate video editing using window pull techniques.",
