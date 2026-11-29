@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "from-solo-videographer-to-5-figure-monthly-production-studio",
+    title: "From Solo Videographer to 5-Figure Monthly Production Studio: The Growth Playbook",
+    description: "Learn how to scale your real estate video business with outsourced video editing and strategic partnerships",
+    date: "2026-11-29",
+    readTime: "6 min read",
+    category: "Business Growth",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "streamline-your-real-estate-video-editing-with-file-organiza",
     title: "Streamline Your Real Estate Video Editing with File Organization and Project Templates",
     description: "Learn how to cut your real estate video edit time in half with proper file organization and project templates",
