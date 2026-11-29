@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "the-complete-guide-to-real-estate-video-editing-20261129",
+    title: "The Complete Guide to Real Estate Video Editing",
+    description: "Discover the ultimate resource for real estate video editing, covering video post-production, property tours, and more",
+    date: "2026-11-29",
+    readTime: "6 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "from-solo-videographer-to-5-figure-monthly-production-studio",
     title: "From Solo Videographer to 5-Figure Monthly Production Studio: The Growth Playbook",
     description: "Learn how to scale your real estate video business with outsourced video editing and strategic partnerships",
