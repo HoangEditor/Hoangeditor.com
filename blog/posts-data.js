@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "boost-engagement-with-captions-and-motion-graphics-20261130",
+    title: "Boost Engagement with Captions and Motion Graphics in Real Estate Videos",
+    description: "Learn how to add captions and motion graphics to your real estate videos to increase engagement and views on social media",
+    date: "2026-11-30",
+    readTime: "4 min read",
+    category: "Marketing & SEO",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "part-107-compliance-safe-flying-rules-for-commercial-real-es",
     title: "Part 107 Compliance: Safe Flying Rules for Commercial Real Estate Drone Shooters",
     description: "Learn about Part 107 compliance and safe flying rules for commercial real estate drone shooters to ensure safe and legal aerial photography",
