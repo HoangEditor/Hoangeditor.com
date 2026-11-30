@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "part-107-compliance-safe-flying-rules-for-commercial-real-es",
+    title: "Part 107 Compliance: Safe Flying Rules for Commercial Real Estate Drone Shooters",
+    description: "Learn about Part 107 compliance and safe flying rules for commercial real estate drone shooters to ensure safe and legal aerial photography",
+    date: "2026-11-30",
+    readTime: "4 min read",
+    category: "Drone & Aerial",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "elevate-your-real-estate-videos-with-animated-lower-thirds-a",
     title: "Elevate Your Real Estate Videos with Animated Lower Thirds and Property Spec Highlights",
     description: "Learn how to add animated lower thirds and property spec highlights to enhance your real estate video editing and boost viewer engagement",
