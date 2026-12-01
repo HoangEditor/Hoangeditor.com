@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "captivating-real-estate-videos-adding-captions-and-motion-gr",
+    title: "Captivating Real Estate Videos: Adding Captions and Motion Graphics",
+    description: "Learn how to boost engagement on social media with captions and motion graphics in real estate video editing",
+    date: "2026-12-01",
+    readTime: "4 min read",
+    category: "Marketing & SEO",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "mastering-window-pull-techniques-in-real-estate-vi-20261130",
     title: "Mastering Window Pull Techniques in Real Estate Video Editing",
     description: "Learn how to balance bright windows with dark interiors in real estate video editing using window pull techniques.",
