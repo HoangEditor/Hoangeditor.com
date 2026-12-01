@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "golden-hour-drone-shots-editing-aerial-footage-for-luxury-wa",
+    title: "Golden Hour Drone Shots: Editing Aerial Footage for Luxury Waterfront Properties",
+    description: "Learn how to edit golden hour drone shots for luxury waterfront properties with expert real estate video editing tips",
+    date: "2026-12-01",
+    readTime: "4 min read",
+    category: "Drone & Aerial",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "mastering-high-wind-drone-filming-post-production-stabilizat",
     title: "Mastering High-Wind Drone Filming: Post-Production Stabilization Secrets",
     description: "Learn how to stabilize high-wind drone footage in post-production with expert tips and tricks for real estate videographers",
