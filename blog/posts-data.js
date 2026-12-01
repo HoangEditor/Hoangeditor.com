@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "mastering-high-wind-drone-filming-post-production-stabilizat",
+    title: "Mastering High-Wind Drone Filming: Post-Production Stabilization Secrets",
+    description: "Learn how to stabilize high-wind drone footage in post-production with expert tips and tricks for real estate videographers",
+    date: "2026-12-01",
+    readTime: "4 min read",
+    category: "Drone & Aerial",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "captivating-real-estate-videos-adding-captions-and-motion-gr",
     title: "Captivating Real Estate Videos: Adding Captions and Motion Graphics",
     description: "Learn how to boost engagement on social media with captions and motion graphics in real estate video editing",
