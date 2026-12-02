@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "choosing-royalty-free-music-for-real-estate-videos-20261202",
+    title: "Choosing Royalty-Free Music for Real Estate Videos",
+    description: "Learn how to select royalty-free music that complements the architecture of a home in your real estate videos",
+    date: "2026-12-02",
+    readTime: "4 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "golden-hour-drone-shots-editing-aerial-footage-for-luxury-wa",
     title: "Golden Hour Drone Shots: Editing Aerial Footage for Luxury Waterfront Properties",
     description: "Learn how to edit golden hour drone shots for luxury waterfront properties with expert real estate video editing tips",
