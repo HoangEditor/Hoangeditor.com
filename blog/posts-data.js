@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "choosing-royalty-free-music-for-real-estate-videos-a-guide",
+    title: "Choosing Royalty-Free Music for Real Estate Videos: A Guide",
+    description: "Learn how to select royalty-free music that complements the architecture of a home in your real estate videos, enhancing the viewer's experience",
+    date: "2026-12-03",
+    readTime: "4 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "elevating-real-estate-videos-layering-b-roll-over-talking-he",
     title: "Elevating Real Estate Videos: Layering B-Roll over Talking Heads",
     description: "Boost engagement in real estate videos by layering B-Roll over agent interviews, enhancing visual dynamics and storytelling",
