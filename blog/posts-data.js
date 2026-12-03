@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "speed-ramping-secrets-for-real-estate-videos-20261203",
+    title: "Speed Ramping Secrets for Real Estate Videos",
+    description: "Learn how to apply speed ramping techniques to make 4-minute property tours feel shorter and more engaging",
+    date: "2026-12-03",
+    readTime: "4 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "elevate-your-real-estate-videos-audio-mixing-for-a-20261203",
     title: "Elevate Your Real Estate Videos: Audio Mixing for Agent Walkthroughs",
     description: "Learn how to enhance your real estate video editing with professional audio mixing techniques, including EQ, compression, and background music ducking.",
