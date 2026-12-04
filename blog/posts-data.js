@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "boost-engagement-with-captions-and-motion-graphics-20261204",
+    title: "Boost Engagement with Captions and Motion Graphics in Real Estate Videos",
+    description: "Learn how to add captions and motion graphics to real estate videos to increase engagement on social media",
+    date: "2026-12-04",
+    readTime: "4 min read",
+    category: "Marketing & SEO",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "speed-ramping-secrets-for-real-estate-videos-20261203",
     title: "Speed Ramping Secrets for Real Estate Videos",
     description: "Learn how to apply speed ramping techniques to make 4-minute property tours feel shorter and more engaging",
