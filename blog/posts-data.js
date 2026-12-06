@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "the-complete-guide-to-real-estate-video-editing-20261206",
+    title: "The Complete Guide to Real Estate Video Editing",
+    description: "Learn the ins and outs of real estate video editing and how to outsource post-production for a seamless property tour experience",
+    date: "2026-12-06",
+    readTime: "6 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "color-consistency-in-real-estate-video-editing-a-g-20261206",
     title: "Color Consistency in Real Estate Video Editing: A Guide",
     description: "Learn how to match colors across drone, camera, and phone footage for a cohesive real estate video edit",
