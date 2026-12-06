@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "speed-ramping-secrets-for-real-estate-videos-20261206",
+    title: "Speed Ramping Secrets for Real Estate Videos",
+    description: "Learn how to apply speed ramping techniques to make 4-minute property tours feel shorter and more engaging",
+    date: "2026-12-06",
+    readTime: "4 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "the-complete-guide-to-real-estate-video-editing-20261206",
     title: "The Complete Guide to Real Estate Video Editing",
     description: "Learn the ins and outs of real estate video editing and how to outsource post-production for a seamless property tour experience",
