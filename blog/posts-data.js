@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "elevate-your-real-estate-videos-layering-b-roll-over-talking",
+    title: "Elevate Your Real Estate Videos: Layering B-Roll over Talking Heads",
+    description: "Discover how to keep agent interviews visually dynamic in real estate videos by layering B-Roll footage",
+    date: "2026-12-06",
+    readTime: "4 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "speed-ramping-secrets-for-real-estate-videos-20261206",
     title: "Speed Ramping Secrets for Real Estate Videos",
     description: "Learn how to apply speed ramping techniques to make 4-minute property tours feel shorter and more engaging",
