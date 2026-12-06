@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "color-consistency-in-real-estate-video-editing-a-g-20261206",
+    title: "Color Consistency in Real Estate Video Editing: A Guide",
+    description: "Learn how to match colors across drone, camera, and phone footage for a cohesive real estate video edit",
+    date: "2026-12-06",
+    readTime: "4 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "mastering-window-pull-techniques-in-real-estate-vi-20261205",
     title: "Mastering Window Pull Techniques in Real Estate Video Editing",
     description: "Learn how to balance bright windows with dark interiors in real estate videos using window pull techniques and outsourced video editing services",
