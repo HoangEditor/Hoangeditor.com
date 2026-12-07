@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "virtual-staging-in-video-what-tools-actually-work-for-moving",
+    title: "Virtual Staging in Video: What Tools Actually Work for Moving Shots?",
+    description: "Discover the best virtual staging tools for moving shots in real estate video editing and enhance your property tours",
+    date: "2026-12-07",
+    readTime: "4 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "streamline-your-workflow-file-organization-and-pro-20261207",
     title: "Streamline Your Workflow: File Organization and Project Templates for Real Estate Video Editing",
     description: "Learn how to cut your edit time in half with efficient file organization and project templates for real estate video editing.",
