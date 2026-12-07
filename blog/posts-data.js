@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "elevate-your-real-estate-videos-mastering-audio-mixing-for-a",
+    title: "Elevate Your Real Estate Videos: Mastering Audio Mixing for Agent Walkthroughs",
+    description: "Learn how to enhance your real estate videos with expert audio mixing techniques, including EQ, compression, and background music ducking.",
+    date: "2026-12-07",
+    readTime: "4 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "virtual-staging-in-video-what-tools-actually-work-for-moving",
     title: "Virtual Staging in Video: What Tools Actually Work for Moving Shots?",
     description: "Discover the best virtual staging tools for moving shots in real estate video editing and enhance your property tours",
