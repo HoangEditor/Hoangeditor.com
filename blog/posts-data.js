@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "elevate-your-real-estate-videos-audio-mixing-for-a-20261208",
+    title: "Elevate Your Real Estate Videos: Audio Mixing for Agent Walkthroughs",
+    description: "Learn how to improve your real estate video editing with expert audio mixing techniques for agent walkthroughs, including EQ, compression, and background music ducking.",
+    date: "2026-12-08",
+    readTime: "4 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "matching-royalty-free-music-to-home-architecture-in-real-est",
     title: "Matching Royalty-Free Music to Home Architecture in Real Estate Videos",
     description: "Learn how to choose royalty-free music that complements the style of the home in your real estate videos, enhancing the viewer experience.",
