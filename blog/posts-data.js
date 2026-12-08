@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "matching-royalty-free-music-to-home-architecture-in-real-est",
+    title: "Matching Royalty-Free Music to Home Architecture in Real Estate Videos",
+    description: "Learn how to choose royalty-free music that complements the style of the home in your real estate videos, enhancing the viewer experience.",
+    date: "2026-12-08",
+    readTime: "4 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "color-matching-for-real-estate-video-editing-a-gui-20261208",
     title: "Color Matching for Real Estate Video Editing: A Guide",
     description: "Learn how to match colors across drone, camera, and phone footage in real estate video editing for a cohesive look.",
