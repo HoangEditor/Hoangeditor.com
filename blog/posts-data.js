@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "enhance-real-estate-videos-layering-b-roll-over-talking-head",
+    title: "Enhance Real Estate Videos: Layering B-Roll over Talking Heads",
+    description: "Boost engagement with dynamic real estate video editing techniques, layering B-Roll over talking heads for captivating property tours",
+    date: "2026-12-09",
+    readTime: "4 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "elevate-your-real-estate-videos-audio-mixing-for-a-20261208",
     title: "Elevate Your Real Estate Videos: Audio Mixing for Agent Walkthroughs",
     description: "Learn how to improve your real estate video editing with expert audio mixing techniques for agent walkthroughs, including EQ, compression, and background music ducking.",
