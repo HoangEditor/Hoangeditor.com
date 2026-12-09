@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "elevating-real-estate-videos-whip-pans-and-mask-transitions",
+    title: "Elevating Real Estate Videos: Whip Pans and Mask Transitions",
+    description: "Learn when to use whip pans and mask transitions in real estate video editing to enhance your property tours without looking cheap",
+    date: "2026-12-09",
+    readTime: "4 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "speed-ramping-secrets-for-real-estate-videos-20261209",
     title: "Speed Ramping Secrets for Real Estate Videos",
     description: "Learn how to apply speed ramping techniques to make 4-minute property tours feel shorter and more engaging",
