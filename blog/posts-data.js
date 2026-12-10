@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "streamline-your-workflow-file-organization-and-pro-20261210",
+    title: "Streamline Your Workflow: File Organization and Project Templates for Real Estate Video Editing",
+    description: "Discover how file organization and project templates can cut your real estate video edit time in half, boosting productivity and efficiency for videographers and production teams.",
+    date: "2026-12-10",
+    readTime: "4 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "elevating-real-estate-videos-whip-pans-and-mask-transitions",
     title: "Elevating Real Estate Videos: Whip Pans and Mask Transitions",
     description: "Learn when to use whip pans and mask transitions in real estate video editing to enhance your property tours without looking cheap",
