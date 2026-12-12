@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "speed-ramping-secrets-for-real-estate-videographer-20261212",
+    title: "Speed Ramping Secrets for Real Estate Videographers",
+    description: "Learn how to apply speed ramping techniques to make 4-minute property tours feel like 60 seconds, enhancing viewer engagement and retention",
+    date: "2026-12-12",
+    readTime: "4 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "color-consistency-in-real-estate-video-editing-a-g-20261211",
     title: "Color Consistency in Real Estate Video Editing: A Guide",
     description: "Learn how to match colors across drone, camera, and phone footage in one edit for stunning real estate videos",
