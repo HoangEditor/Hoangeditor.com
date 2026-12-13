@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "the-complete-guide-to-real-estate-video-editing-20261213",
+    title: "The Complete Guide to Real Estate Video Editing",
+    description: "Discover the ultimate resource for real estate video editing, covering tips, best practices, and how to outsource post-production efficiently.",
+    date: "2026-12-13",
+    readTime: "6 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "elevate-real-estate-videos-layering-b-roll-over-talking-head",
     title: "Elevate Real Estate Videos: Layering B-Roll over Talking Heads",
     description: "Boost engagement with visually dynamic agent interviews in real estate videos",
