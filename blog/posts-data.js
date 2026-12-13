@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "color-matching-for-real-estate-video-editing-a-gui-20261213",
+    title: "Color Matching for Real Estate Video Editing: A Guide",
+    description: "Learn how to match colors across drone, camera, and phone footage in one edit for stunning real estate videos",
+    date: "2026-12-13",
+    readTime: "4 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "the-complete-guide-to-real-estate-video-editing-20261213",
     title: "The Complete Guide to Real Estate Video Editing",
     description: "Discover the ultimate resource for real estate video editing, covering tips, best practices, and how to outsource post-production efficiently.",
