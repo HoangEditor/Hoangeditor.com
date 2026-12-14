@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "streamline-your-real-estate-video-editing-file-org-20261214",
+    title: "Streamline Your Real Estate Video Editing: File Organization and Project Templates",
+    description: "Learn how to cut your edit time in half with efficient file organization and project templates for real estate video editing",
+    date: "2026-12-14",
+    readTime: "4 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "color-matching-for-real-estate-video-editing-a-gui-20261214",
     title: "Color Matching for Real Estate Video Editing: A Guide",
     description: "Learn how to match colors across drone, camera, and phone footage in one edit for stunning real estate videos",
