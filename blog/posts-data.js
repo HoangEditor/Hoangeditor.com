@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "color-matching-for-real-estate-video-editing-a-gui-20261215",
+    title: "Color Matching for Real Estate Video Editing: A Guide",
+    description: "Learn how to match colors across drone, camera, and phone footage in one edit for stunning real estate videos",
+    date: "2026-12-15",
+    readTime: "4 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "whip-pans-and-mask-transitions-in-real-estate-vide-20261215",
     title: "Whip Pans and Mask Transitions in Real Estate Video Editing: Tips and Tricks",
     description: "Learn when to use whip pans and mask transitions in real estate video editing to elevate your property tours without looking cheap",
