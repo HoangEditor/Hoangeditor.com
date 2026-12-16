@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "layering-b-roll-over-talking-heads-elevating-real-estate-vid",
+    title: "Layering B-Roll over Talking Heads: Elevating Real Estate Videos",
+    description: "Discover how layering B-Roll over talking heads enhances real estate video editing and keeps agent interviews visually dynamic",
+    date: "2026-12-16",
+    readTime: "4 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "mastering-window-pull-techniques-in-real-estate-vi-20261216",
     title: "Mastering Window Pull Techniques in Real Estate Video Editing",
     description: "Learn how to balance bright windows with dark interiors in real estate videos using window pull techniques and outsourced video editing services",
