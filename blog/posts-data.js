@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "streamline-your-workflow-file-organization-and-pro-20261219",
+    title: "Streamline Your Workflow: File Organization and Project Templates for Real Estate Video Editing",
+    description: "Boost efficiency in real estate video post-production with organized files and project templates, saving you time and effort.",
+    date: "2026-12-19",
+    readTime: "4 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "color-matching-for-real-estate-video-editing-a-comprehensive",
     title: "Color Matching for Real Estate Video Editing: A Comprehensive Guide",
     description: "Learn how to match colors across drone, camera, and phone footage in real estate video editing for a cohesive look.",
