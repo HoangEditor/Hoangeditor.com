@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "the-complete-guide-to-real-estate-video-editing-20261220",
+    title: "The Complete Guide to Real Estate Video Editing",
+    description: "Learn the ins and outs of real estate video editing and how to outsource post-production for a seamless workflow",
+    date: "2026-12-20",
+    readTime: "6 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "mastering-window-pull-techniques-in-real-estate-vi-20261220",
     title: "Mastering Window Pull Techniques in Real Estate Video Editing",
     description: "Learn how to balance bright windows with dark interiors in real estate videos using window pull techniques and outsourced video editing services.",
