@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "streamline-your-workflow-file-organization-and-pro-20261221",
+    title: "Streamline Your Workflow: File Organization and Project Templates for Real Estate Video Editing",
+    description: "Boost efficiency in real estate video post-production with organized files and project templates",
+    date: "2026-12-21",
+    readTime: "4 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "boost-engagement-with-captions-and-motion-graphics-20261221",
     title: "Boost Engagement with Captions and Motion Graphics in Real Estate Videos",
     description: "Learn how to add captions and motion graphics to real estate videos for better social media engagement",
