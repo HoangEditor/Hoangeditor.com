@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "streamline-your-workflow-file-organization-and-pro-20261222",
+    title: "Streamline Your Workflow: File Organization and Project Templates for Real Estate Video Editing",
+    description: "Learn how to cut your edit time in half with efficient file organization and project templates for real estate video editing",
+    date: "2026-12-22",
+    readTime: "4 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "speed-ramping-secrets-for-real-estate-videos-20261222",
     title: "Speed Ramping Secrets for Real Estate Videos",
     description: "Learn how to apply speed ramping techniques to make 4-minute property tours feel like 60 seconds, boosting engagement and sales",
