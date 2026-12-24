@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "editing-agent-bio-videos-that-convert",
+    title: "Editing Agent Bio Videos That Convert",
+    description: "Learn how to edit agent bio videos that drive high-end listings with Hoang Editor's expert real estate video editing services.",
+    date: "2026-12-24",
+    readTime: "4 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "color-consistency-in-real-estate-video-editing-a-g-20261224",
     title: "Color Consistency in Real Estate Video Editing: A Guide",
     description: "Learn how to match colors across drone, camera, and phone footage for a cohesive real estate video edit",
