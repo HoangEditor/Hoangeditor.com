@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "mastering-window-pull-techniques-in-real-estate-vi-20261225",
+    title: "Mastering Window Pull Techniques in Real Estate Video Editing",
+    description: "Learn how to balance bright windows with dark interiors in real estate videos using window pull techniques and outsourced video editing services.",
+    date: "2026-12-25",
+    readTime: "4 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "elevate-your-real-estate-videos-audio-mixing-for-a-20261225",
     title: "Elevate Your Real Estate Videos: Audio Mixing for Agent Walkthroughs",
     description: "Learn how to enhance your real estate video editing with expert audio mixing techniques, including EQ, compression, and background music ducking.",
