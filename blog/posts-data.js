@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "boost-engagement-with-captions-and-motion-graphics-20261226",
+    title: "Boost Engagement with Captions and Motion Graphics in Real Estate Videos",
+    description: "Learn how to add captions and motion graphics to your real estate videos to increase engagement and views on social media",
+    date: "2026-12-26",
+    readTime: "4 min read",
+    category: "Marketing & SEO",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "mastering-window-pull-techniques-in-real-estate-vi-20261226",
     title: "Mastering Window Pull Techniques in Real Estate Video Editing",
     description: "Learn how to balance bright windows with dark interiors in real estate videos using window pull techniques and outsourced video editing services.",
