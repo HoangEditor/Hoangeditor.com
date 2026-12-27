@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "the-complete-guide-to-real-estate-video-editing-20261227",
+    title: "The Complete Guide to Real Estate Video Editing",
+    description: "Master real estate video editing with our ultimate guide, covering post-production, property tours, and outsourcing tips.",
+    date: "2026-12-27",
+    readTime: "6 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "boost-engagement-with-captions-and-motion-graphics-20261227",
     title: "Boost Engagement with Captions and Motion Graphics in Real Estate Video Editing",
     description: "Learn how to keep social media viewers engaged with captions and motion graphics in real estate video editing",
