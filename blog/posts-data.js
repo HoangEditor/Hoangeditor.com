@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "elevate-your-real-estate-videos-whip-pans-and-mask-transitio",
+    title: "Elevate Your Real Estate Videos: Whip Pans and Mask Transitions",
+    description: "Learn when to use whip pans and mask transitions in real estate video editing to elevate your property tours without looking cheap",
+    date: "2026-12-27",
+    readTime: "4 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "the-complete-guide-to-real-estate-video-editing-20261227",
     title: "The Complete Guide to Real Estate Video Editing",
     description: "Master real estate video editing with our ultimate guide, covering post-production, property tours, and outsourcing tips.",
