@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "boost-engagement-with-captions-and-motion-graphics-20261228",
+    title: "Boost Engagement with Captions and Motion Graphics in Real Estate Video Editing",
+    description: "Learn how to keep social media viewers engaged with captions and motion graphics in real estate video editing",
+    date: "2026-12-28",
+    readTime: "4 min read",
+    category: "Marketing & SEO",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "whip-pans-and-mask-transitions-elevating-your-real-20261227",
     title: "Whip Pans and Mask Transitions: Elevating Your Real Estate Videos",
     description: "Learn when to use whip pans and mask transitions in real estate video editing to enhance your property tours without looking cheap",
