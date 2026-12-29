@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "whip-pans-and-mask-transitions-in-real-estate-vide-20261229",
+    title: "Whip Pans and Mask Transitions in Real Estate Video Editing: Tips and Tricks",
+    description: "Learn when to use whip pans and mask transitions in real estate video editing to enhance your property tours without looking cheap",
+    date: "2026-12-29",
+    readTime: "4 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "color-consistency-in-real-estate-video-editing-a-g-20261229",
     title: "Color Consistency in Real Estate Video Editing: A Guide",
     description: "Learn how to match colors across drone, camera, and phone footage in real estate video editing for a cohesive look",
