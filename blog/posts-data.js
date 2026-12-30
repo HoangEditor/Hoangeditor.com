@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "mastering-window-pull-techniques-in-real-estate-vi-20261230",
+    title: "Mastering Window Pull Techniques in Real Estate Video Editing",
+    description: "Learn how to balance bright windows with dark interiors in real estate videos using window pull techniques and outsourced video editing services.",
+    date: "2026-12-30",
+    readTime: "4 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "whip-pans-and-mask-transitions-in-real-estate-vide-20261229",
     title: "Whip Pans and Mask Transitions in Real Estate Video Editing: Tips and Tricks",
     description: "Learn when to use whip pans and mask transitions in real estate video editing to enhance your property tours without looking cheap",
