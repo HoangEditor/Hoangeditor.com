@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "streamline-your-workflow-file-organization-and-pro-20261230",
+    title: "Streamline Your Workflow: File Organization and Project Templates for Real Estate Video Editing",
+    description: "Boost efficiency in real estate video post-production with organized files and project templates",
+    date: "2026-12-30",
+    readTime: "4 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "mastering-window-pull-techniques-in-real-estate-vi-20261230",
     title: "Mastering Window Pull Techniques in Real Estate Video Editing",
     description: "Learn how to balance bright windows with dark interiors in real estate videos using window pull techniques and outsourced video editing services.",
