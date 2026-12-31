@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "elevating-real-estate-videos-layering-b-roll-over--20261231",
+    title: "Elevating Real Estate Videos: Layering B-Roll over Talking Heads",
+    description: "Discover how to keep agent interviews visually dynamic in real estate videos by layering B-Roll footage",
+    date: "2026-12-31",
+    readTime: "4 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "streamline-your-workflow-file-organization-and-pro-20261230",
     title: "Streamline Your Workflow: File Organization and Project Templates for Real Estate Video Editing",
     description: "Boost efficiency in real estate video post-production with organized files and project templates",
