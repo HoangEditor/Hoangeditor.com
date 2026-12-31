@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "elevating-real-estate-videos-whip-pans-and-mask-tr-20261231",
+    title: "Elevating Real Estate Videos: Whip Pans and Mask Transitions",
+    description: "Learn when to use whip pans and mask transitions in real estate video editing to enhance your property tours without looking cheap",
+    date: "2026-12-31",
+    readTime: "4 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "elevating-real-estate-videos-layering-b-roll-over--20261231",
     title: "Elevating Real Estate Videos: Layering B-Roll over Talking Heads",
     description: "Discover how to keep agent interviews visually dynamic in real estate videos by layering B-Roll footage",
