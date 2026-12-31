@@ -4,6 +4,15 @@
  */
 var BLOG_POSTS = [
   {
+    slug: "streamline-your-real-estate-video-editing-with-fil-20261231",
+    title: "Streamline Your Real Estate Video Editing with File Organization and Project Templates",
+    description: "Learn how to cut your edit time in half with efficient file organization and project templates for real estate video editing",
+    date: "2026-12-31",
+    readTime: "4 min read",
+    category: "Video Editing",
+    icon: "fa-file-lines"
+  },
+  {
     slug: "elevating-real-estate-videos-whip-pans-and-mask-tr-20261231",
     title: "Elevating Real Estate Videos: Whip Pans and Mask Transitions",
     description: "Learn when to use whip pans and mask transitions in real estate video editing to enhance your property tours without looking cheap",
